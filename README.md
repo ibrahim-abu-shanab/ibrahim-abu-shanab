@@ -21,7 +21,7 @@
 
 - 🎓 **Fırat University** — Computer Engineering
 - 🎓 **Anadolu University** — Media & Communication
-- 💻 Full-Stack Development & Software Engineering
+- 💻 Full-Stack Development & Computer Engineering
 - 🌐 Personal Website: [abushanab.dev](https://abushanab.dev)
 
 ### Technologies & Tools
